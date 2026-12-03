@@ -1,6 +1,6 @@
 # F.E.A.R. VR — Extraction Point, Perseus Mandate and the Original Campaign
 
-> **NeuroLoc release:** `v1.1.1`
+> **NeuroLoc release:** `v1.2.0`
 
 [Русская версия](README_RU.md)
 
@@ -78,6 +78,12 @@ New profiles use **Auto Pickup** by default.
 
 The VR button layout lets you rebind the menu and flashlight. Hold Y opens the menu by default. You can disable this backup in the layout settings. The flashlight has a dedicated reset that restores the forehead gesture.
 <!-- readme-review: VR-CONTROLS-STEAM-LAYOUT-MENU-462 -->
+
+In VR Options → Controls → Button Layout, Quick Save defaults to holding B. Quick Load uses the quick-save slot and starts unbound. Both actions can be rebound.
+<!-- readme-review: VR-QUICKSAVE-BINDING-483 -->
+<!-- readme-review: VR-QUICKLOAD-BINDING-484 -->
+<!-- readme-review: VR-QUICKSAVE-NOTICE-COMPLETION-488 -->
+
 <!-- readme-review: VR-FLASHLIGHT-BINDING-HAPTICS-461 -->
 <!-- readme-review: VR-MENU-BACKUP-Y-468 -->
 

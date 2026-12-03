@@ -6,6 +6,18 @@ This document summarizes the **major changes** made to the independent VR projec
 
 ## [Unreleased]
 
+## [v1.2.0]
+
+- Fixed rendering of the Dot and Beam + Dot aim indicators in Extraction Point. Both modes are now clearly visible in both eyes on GOG and Steam. <!-- change-id: XP-VR-AIM-INDICATOR-FOV-480 -->
+- In Extraction Point and Perseus Mandate, Load is available whenever at least one valid save slot exists. <!-- change-id: XP-PM-LOAD-MENU-SLOTS-481 -->
+- Improved save-list reading in Extraction Point and Perseus Mandate. An empty read is retried, including when viewing a newly created save. <!-- change-id: XP-PM-SAVE-INDEX-READ-482 -->
+- Quick Save is available in the VR button layout. The default binding is hold B. <!-- change-id: VR-QUICKSAVE-BINDING-483 -->
+- Quick Load is available in the VR button layout and loads from the quick-save slot. It starts unbound. <!-- change-id: VR-QUICKLOAD-BINDING-484 -->
+- In Extraction Point and Perseus Mandate, bullet tracers no longer obscure the ASP and VES scopes when firing in slow motion. <!-- change-id: XP-PM-SCOPE-TRACER-486 -->
+- After a successful quick save, a notification appears in the center of the VR view and fades out by the end of the third second. <!-- change-id: VR-QUICKSAVE-NOTICE-COMPLETION-488 -->
+- Fixed an engine crash on exit in Extraction Point and Perseus Mandate that could trigger the Windows error sound. <!-- change-id: VR-EXIT-HAVOK-ORDER-489 -->
+- Fixed an engine crash on exit after loading a level in the original F.E.A.R. on GOG and Steam. <!-- change-id: FEAR-EXIT-HAVOK-ORDER-490 -->
+
 ## [v1.1.1]
 
 - Touch inputs and thumb rests are now off by default. Enable Use Touch Sensors (Experimental) to use them in bindings and combinations. Saved touch bindings are paused while the option is off. The default touch delay is 0.3 seconds. <!-- change-id: VR-SENSOR-SETTINGS-DELAY-476 -->

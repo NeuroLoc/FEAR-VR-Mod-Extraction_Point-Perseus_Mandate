@@ -1,6 +1,6 @@
 # F.E.A.R. VR — Extraction Point, Perseus Mandate и оригинальная кампания
 
-> **Выпуск NeuroLoc:** `v1.1.1`
+> **Выпуск NeuroLoc:** `v1.2.0`
 
 [English version](README.md)
 
@@ -78,6 +78,12 @@ NeuroLoc записал геймплей в VR из обоих дополнен�
 
 В раскладке VR можно переназначить меню и фонарь. Удержание Y по умолчанию открывает меню. Этот резерв отключается в настройках раскладки. У фонаря есть отдельный сброс к штатному жесту у лба.
 <!-- readme-review: VR-CONTROLS-STEAM-LAYOUT-MENU-462 -->
+
+В меню «Опции VR → Управление → Раскладка кнопок» быстрое сохранение по умолчанию вызывается удержанием B. Быстрая загрузка открывает быстрый слот, её кнопку нужно назначить самостоятельно. Оба действия можно переназначить.
+<!-- readme-review: VR-QUICKSAVE-BINDING-483 -->
+<!-- readme-review: VR-QUICKLOAD-BINDING-484 -->
+<!-- readme-review: VR-QUICKSAVE-NOTICE-COMPLETION-488 -->
+
 <!-- readme-review: VR-FLASHLIGHT-BINDING-HAPTICS-461 -->
 <!-- readme-review: VR-MENU-BACKUP-Y-468 -->
 
