@@ -6,6 +6,12 @@ This document summarizes the **major changes** made to the independent VR projec
 
 ## [Unreleased]
 
+## [v1.3.0]
+
+- The Weapon Holsters modes and their tooltip now explain when the weapon wheel and holsters are available. <!-- change-id: VR-HOLSTER-MODE-TEXT-492 -->
+- Diagnostic Mode is now available in the main VR Options menu. It starts off each time the game launches. When enabled, it records VR events, weapon interactions, saves, and error details in `VR_Diagnostics.log`. <!-- change-id: FEAR-VR-DIAGNOSTICS-491 -->
+- Fixed a crash in Perseus Mandate that could occur when drawing a weapon from a holster with Grip. <!-- change-id: PM-VR-HOLSTER-QUERY-495 -->
+
 ## [v1.2.0]
 
 - Fixed rendering of the Dot and Beam + Dot aim indicators in Extraction Point. Both modes are now clearly visible in both eyes on GOG and Steam. <!-- change-id: XP-VR-AIM-INDICATOR-FOV-480 -->

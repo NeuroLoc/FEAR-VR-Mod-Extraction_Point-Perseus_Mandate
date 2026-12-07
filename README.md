@@ -1,6 +1,6 @@
 # F.E.A.R. VR — Extraction Point, Perseus Mandate and the Original Campaign
 
-> **NeuroLoc release:** `v1.2.0`
+> **NeuroLoc release:** `v1.3.0`
 
 [Русская версия](README_RU.md)
 
@@ -87,9 +87,12 @@ In VR Options → Controls → Button Layout, Quick Save defaults to holding B. 
 <!-- readme-review: VR-FLASHLIGHT-BINDING-HAPTICS-461 -->
 <!-- readme-review: VR-MENU-BACKUP-Y-468 -->
 
-The layout uses the available OpenXR inputs for each hand. Trigger and Grip support taps and holds. To capture a controller issue, turn on VR input diagnostics in the layout. VR_Input_Diagnostics.log is written to the game folder. Touch inputs are off by default. Enable Use Touch Sensors (Experimental) to assign them, and set a touch delay between 0 and 5 seconds. A value of 0 disables the delay. A PICO user reported that VR input worked, with frequent accidental touches before this option was added. The new settings were tested by NeuroLoc on Meta Quest 3.
+The layout uses the available OpenXR inputs for each hand. Trigger and Grip support taps and holds. Touch inputs are off by default. Enable Use Touch Sensors (Experimental) to assign them, and set a touch delay between 0 and 5 seconds. A value of 0 disables the delay. A PICO user reported that VR input worked, with frequent accidental touches before this option was added. The new settings were tested by NeuroLoc on Meta Quest 3.
 <!-- readme-review: VR-OPENXR-UNIVERSAL-INPUT-471 -->
+For a bug report, enable **Diagnostic Mode** in the main **VR Options** menu and reproduce the issue. After exiting the game, copy `VR_Diagnostics.log` from the folder next to the game executable. Diagnostic Mode starts off each time the game launches. Enabling it for the first time in a launch replaces the previous log.
+
 <!-- readme-review: VR-INPUT-CONTACT-DIAGNOSTICS-472 -->
+<!-- readme-review: FEAR-VR-DIAGNOSTICS-491 -->
 <!-- readme-review: VR-SENSOR-SETTINGS-DELAY-476 -->
 
 ## Updating and Uninstalling the Mod
