@@ -4,6 +4,11 @@
 
 [Русская версия](README_RU.md)
 
+> [!WARNING]
+> **Security and antivirus warnings**
+>
+> Some browsers and antivirus products flag the download. [Read the audit findings and report a warning](SECURITY.md) before installing.
+
 **An unofficial VR modification for F.E.A.R., F.E.A.R. Extraction Point, and F.E.A.R. Perseus Mandate.**
 
 **NeuroLoc** developed the VR ports of **Extraction Point** and **Perseus Mandate** and extensively updated the VR modification for the original **F.E.A.R.** The package contains only the VR modification files. Install the compatible base game or expansion separately before applying the mod.
