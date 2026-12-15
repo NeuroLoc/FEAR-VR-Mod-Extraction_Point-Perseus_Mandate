@@ -16,7 +16,3 @@ F.E.A.R. and its expansions were designed for a monitor. To make the camera foll
 NeuroLoc investigated the reports and conducted a comprehensive static security audit of v1.3.0. Of 91 components rebuilt from source, **90 matched the release byte for byte**. The remaining component differed only in two timestamps. All ten plug-ins examined in response to the reported detections matched exactly.
 
 The review found no evidence of malicious functionality, including cryptocurrency mining or data theft, in the materials examined. The rebuild used the same computer. The author could not fully verify 25 other components from source or observe the mod running in an isolated environment. The audit cannot guarantee safety or confirm that every warning is a false positive.
-
-## Report a new warning
-
-[Open a GitHub issue](https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate/issues/new). Include the mod version, file name, browser or antivirus product, exact warning and date. Remove personal details from screenshots. Do not post private logs or executable files.
