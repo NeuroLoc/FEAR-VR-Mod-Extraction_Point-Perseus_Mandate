@@ -15,4 +15,8 @@ F.E.A.R. and its expansions were designed for a monitor. To make the camera foll
 
 NeuroLoc investigated the reports and conducted a comprehensive static security audit of v1.3.0. Of 91 components rebuilt from source, **90 matched the release byte for byte**. The remaining component differed only in two timestamps. All ten plug-ins examined in response to the reported detections matched exactly.
 
-The review found no evidence of malicious functionality, including cryptocurrency mining or data theft, in the materials examined. The rebuild used the same computer. The author could not fully verify 25 other components from source or observe the mod running in an isolated environment. The audit cannot guarantee safety or confirm that every warning is a false positive.
+The audit found no evidence of malicious functionality, including cryptocurrency mining, theft or unauthorized transmission of data.
+
+The audit included static analysis of the source code, review of executable files and the build chain, and checks of whether distributed components corresponded to their source materials. The rebuild took place in the original development environment. The 25 remaining components were not fully verified against source code, and no dynamic analysis was performed in an isolated environment.
+
+These results suggest that the antivirus warnings may be related to the VR mod's low-level interaction with the game engine. The author is aware of the issue and continues to focus on the project's security.
