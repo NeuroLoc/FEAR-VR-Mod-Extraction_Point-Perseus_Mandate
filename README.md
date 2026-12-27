@@ -1,6 +1,6 @@
 # F.E.A.R. VR — Extraction Point, Perseus Mandate and the Original Campaign
 
-> **NeuroLoc release:** `v1.3.0`
+> **NeuroLoc release:** `v1.3.1`
 
 [Русская версия](README_RU.md)
 

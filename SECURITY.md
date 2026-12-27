@@ -3,6 +3,8 @@
 [Русская версия](SECURITY_RU.md) · [Back to the project](README.md)
 
 > [!WARNING]
+> The scan results and audit below cover v1.3.0 only. The v1.3.1 archive has changed and has not been assessed in those reports.
+>
 > Chrome and Firefox users have reported blocked downloads of the **v1.3.0** 3-in-1 package. In the 9 December 2026 [VirusTotal report](https://www.virustotal.com/gui/file/9ead4a735cf4d903d85ef6bedfa98b10af9927d270844e2aa09fd8de2beb43ae), **27 of 64** engines flagged the archive. Results can change over time. If you see a warning, keep protection enabled and pause the installation.
 
 [PlayGround.ru](https://www.playground.ru/fear/file/f_e_a_r_vr_modifikatsii_3v1_dlya_extraction_point_i_perseus_mandate_originalnoj_f_e_a_r-1893064) approved the same v1.3.0 archive for publication. Its file hash matches the GitHub release. The portal links to the same VirusTotal report, so its approval does not mean every scanner cleared the file.

@@ -6,6 +6,10 @@ This document summarizes the **major changes** made to the independent VR projec
 
 ## [Unreleased]
 
+## [v1.3.1]
+
+- Fixed a crash when subtitles appeared in Extraction Point VR on GOG and Steam. You can now leave subtitles on during full VR cutscenes. <!-- change-id: XP-SUBTITLES-496 -->
+
 ## [v1.3.0]
 
 - The Weapon Holsters modes and their tooltip now explain when the weapon wheel and holsters are available. <!-- change-id: VR-HOLSTER-MODE-TEXT-492 -->
