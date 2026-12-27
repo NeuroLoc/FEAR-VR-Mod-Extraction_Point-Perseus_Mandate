@@ -168,6 +168,8 @@ If you encounter a problem, please open an **Issue** in this GitHub repository. 
 - If possible, record the issue and share a link to the clip on YouTube or another video host.
 - Relevant logs, if available.
 
+Issues are public. If you prefer to share crash dumps or logs privately, email them to **neuroloc89@gmail.com**.
+
 Please check existing Issues before submitting a new report.
 
 ## Author and Links
